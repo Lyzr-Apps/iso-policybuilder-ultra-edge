@@ -1,0 +1,46 @@
+{
+  "workflow_type": "single_agent",
+  "agents": [
+    {
+      "agent_id": "696da1a2c3a33af8ef060f83",
+      "name": "Policy Generator Agent",
+      "type": "Single",
+      "status": "created",
+      "node_id": "policy_generator_agent"
+    }
+  ],
+  "workflow": {
+    "nodes": [
+      {
+        "id": "user_input",
+        "type": "Input",
+        "label": "Policy Generation Request",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "policy_generator_agent",
+        "type": "Agent",
+        "label": "Policy Generator Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "policy_output",
+        "type": "Output",
+        "label": "ISO27001 Policy Document",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "user_input",
+        "target": "policy_generator_agent"
+      },
+      {
+        "source": "policy_generator_agent",
+        "target": "policy_output"
+      }
+    ]
+  },
+  "created_at": "2026-01-19T00:00:00Z",
+  "updated_at": "2026-01-19T00:00:00Z"
+}

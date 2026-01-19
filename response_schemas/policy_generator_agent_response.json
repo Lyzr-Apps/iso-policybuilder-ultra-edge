@@ -1,0 +1,463 @@
+{
+  "agent_name": "Policy Generator Agent",
+  "agent_id": "696da1a2c3a33af8ef060f83",
+  "agent_purpose": "policy_generator",
+  "description": "Generates comprehensive ISO27001-compliant policy documents with detailed sections including purpose, scope, roles/responsibilities, policy statements, procedures, compliance requirements, and ISO27001 control mappings. Tailored to company size, industry sector, and specific security requirements.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "policy_document": {
+        "title": "string",
+        "policy_type": "string",
+        "version": "string",
+        "effective_date": "string",
+        "review_date": "string",
+        "sections": {
+          "purpose": "string",
+          "scope": "string",
+          "roles_and_responsibilities": [
+            {
+              "role": "string",
+              "responsibilities": [
+                "string"
+              ]
+            }
+          ],
+          "policy_statements": [
+            {
+              "statement_id": "string",
+              "title": "string",
+              "description": "string",
+              "requirements": [
+                "string"
+              ]
+            }
+          ],
+          "procedures": [
+            {
+              "procedure_id": "string",
+              "title": "string",
+              "steps": [
+                "string"
+              ]
+            }
+          ],
+          "compliance_requirements": {
+            "iso27001_controls": [
+              "string"
+            ],
+            "control_mappings": [
+              {
+                "control_id": "string",
+                "control_name": "string",
+                "policy_alignment": "string"
+              }
+            ]
+          },
+          "review_schedule": {
+            "frequency": "string",
+            "responsible_party": "string",
+            "approval_authority": "string"
+          }
+        }
+      },
+      "metadata": {
+        "company_name": "string",
+        "industry_sector": "string",
+        "company_size": "string",
+        "generation_notes": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "policy_document": {
+        "title": "Access Control Policy",
+        "policy_type": "Access Control",
+        "version": "1.0",
+        "effective_date": "2024-07-01",
+        "review_date": "2025-07-01",
+        "sections": {
+          "purpose": "The purpose of this Access Control Policy is to establish requirements for granting, reviewing, and revoking access to information systems and resources, thereby protecting the organization's data from unauthorized access, disclosure, alteration, or destruction. This policy supports the organization's commitment to safeguarding sensitive information and complies with applicable ISO27001:2022 controls.",
+          "scope": "This policy applies to all employees, contractors, consultants, vendors, and third parties who access information systems owned or operated by the organization. The policy covers physical and logical access to all computing resources, applications, network devices, data storage solutions, and communication platforms. Exclusions include systems managed solely by sanctioned third-party providers where contractual controls supersede internal policies. The policy applies globally to all business locations.",
+          "roles_and_responsibilities": [
+            {
+              "role": "Information Security Manager",
+              "responsibilities": [
+                "Develop, implement, and maintain access control standards",
+                "Monitor access control compliance",
+                "Approve privileged access requests"
+              ]
+            },
+            {
+              "role": "System Owner",
+              "responsibilities": [
+                "Assess access needs for systems under their control",
+                "Approve and review user access rights",
+                "Ensure timely revocation of access when no longer needed"
+              ]
+            },
+            {
+              "role": "Data Owner",
+              "responsibilities": [
+                "Classify data and assign appropriate access levels",
+                "Authorize data-specific access permissions"
+              ]
+            },
+            {
+              "role": "End User",
+              "responsibilities": [
+                "Use only authorized access rights",
+                "Safeguard authentication credentials",
+                "Report access-related incidents promptly"
+              ]
+            },
+            {
+              "role": "Compliance Officer",
+              "responsibilities": [
+                "Periodically review access logs and audit trails",
+                "Ensure alignment with regulatory requirements"
+              ]
+            }
+          ],
+          "policy_statements": [
+            {
+              "statement_id": "AC-01",
+              "title": "User Registration and De-registration",
+              "description": "All users must be formally registered, and their access must be approved in accordance with documented procedures.",
+              "requirements": [
+                "Access is granted on a need-to-know and least privilege basis.",
+                "De-registration and access revocation must occur immediately upon employment termination or role change."
+              ]
+            },
+            {
+              "statement_id": "AC-02",
+              "title": "Access Rights Review",
+              "description": "System owners must review user access rights at least quarterly.",
+              "requirements": [
+                "Reviews ensure that access remains appropriate for each user\u2019s current role and responsibilities.",
+                "Any inappropriate access must be remediated promptly."
+              ]
+            },
+            {
+              "statement_id": "AC-03",
+              "title": "Authentication Management",
+              "description": "Strong authentication mechanisms, such as multi-factor authentication, must be used where appropriate.",
+              "requirements": [
+                "All privileged and remote access must require multi-factor authentication.",
+                "Password complexity requirements must be enforced according to organizational standards."
+              ]
+            },
+            {
+              "statement_id": "AC-04",
+              "title": "Privileged Access Control",
+              "description": "Privileges must be granted judiciously, monitored, and reviewed regularly.",
+              "requirements": [
+                "Privileged accounts are to be used only for designated administrative functions.",
+                "Privileged user activities must be logged and reviewed for anomalies."
+              ]
+            },
+            {
+              "statement_id": "AC-05",
+              "title": "Third-Party Access",
+              "description": "Third-party access to systems and data is permitted only when necessary and must be controlled through formal agreements and monitoring.",
+              "requirements": [
+                "Third-party users are subject to the same access provisioning and review processes as internal users.",
+                "Access must be removed at project completion or contract termination."
+              ]
+            }
+          ],
+          "procedures": [
+            {
+              "procedure_id": "PROC-AC-01",
+              "title": "User Access Provisioning",
+              "steps": [
+                "Manager submits a formal access request for a new user.",
+                "System Owner reviews and approves access based on role requirements.",
+                "IT administers user account creation, assigns roles and permissions.",
+                "User is notified and provided with initial login instructions."
+              ]
+            },
+            {
+              "procedure_id": "PROC-AC-02",
+              "title": "User Access Revocation",
+              "steps": [
+                "HR notifies IT of employee separation or role change.",
+                "IT disables user accounts and removes system access.",
+                "System Owner verifies the revocation is complete.",
+                "Access rights logs are updated and retained for audit purposes."
+              ]
+            },
+            {
+              "procedure_id": "PROC-AC-03",
+              "title": "Quarterly Access Review",
+              "steps": [
+                "System Owner exports a list of users and access rights.",
+                "Review is performed to verify appropriateness of access.",
+                "Findings are documented, and any changes required are actioned.",
+                "Completed review is submitted to Information Security Manager for retention."
+              ]
+            }
+          ],
+          "compliance_requirements": {
+            "iso27001_controls": [
+              "A.5.15",
+              "A.5.16",
+              "A.5.17",
+              "A.5.18",
+              "A.8.2",
+              "A.8.3"
+            ],
+            "control_mappings": [
+              {
+                "control_id": "A.5.15",
+                "control_name": "Access control",
+                "policy_alignment": "All access to information and systems is managed and controlled in line with business and security requirements."
+              },
+              {
+                "control_id": "A.5.16",
+                "control_name": "Identity management",
+                "policy_alignment": "Identity lifecycle (provisioning, review, deactivation) is governed through structured processes."
+              },
+              {
+                "control_id": "A.5.17",
+                "control_name": "Authentication information",
+                "policy_alignment": "Requirements for authentication, including multi-factor authentication, are enforced."
+              },
+              {
+                "control_id": "A.5.18",
+                "control_name": "Access rights",
+                "policy_alignment": "Granting and reviewing of access rights is controlled and documented."
+              },
+              {
+                "control_id": "A.8.2",
+                "control_name": "Privileged access rights",
+                "policy_alignment": "Privileged access is tightly controlled, limited, and reviewed regularly."
+              },
+              {
+                "control_id": "A.8.3",
+                "control_name": "Information access restriction",
+                "policy_alignment": "Information access is restricted according to classification and need-to-know principles."
+              }
+            ]
+          },
+          "review_schedule": {
+            "frequency": "Annual",
+            "responsible_party": "Information Security Manager",
+            "approval_authority": "Chief Information Officer (CIO)"
+          }
+        }
+      },
+      "metadata": {
+        "company_name": "Sample Company Ltd.",
+        "industry_sector": "Technology",
+        "company_size": "Medium (51-500 employees)",
+        "generation_notes": "Sample Access Control Policy generated for demonstration. Roles, procedures, and frequency adapted for a technology firm of medium size. Minor assumptions made on system usage and organizational structure."
+      }
+    },
+    "metadata": {
+      "agent_name": "Policy Generator Agent",
+      "timestamp": "2024-07-03T15:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-19T03:17:25.712123",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "policy_document": {
+        "title": "Access Control Policy",
+        "policy_type": "Access Control",
+        "version": "1.0",
+        "effective_date": "2024-07-01",
+        "review_date": "2025-07-01",
+        "sections": {
+          "purpose": "The purpose of this Access Control Policy is to establish requirements for granting, reviewing, and revoking access to information systems and resources, thereby protecting the organization's data from unauthorized access, disclosure, alteration, or destruction. This policy supports the organization's commitment to safeguarding sensitive information and complies with applicable ISO27001:2022 controls.",
+          "scope": "This policy applies to all employees, contractors, consultants, vendors, and third parties who access information systems owned or operated by the organization. The policy covers physical and logical access to all computing resources, applications, network devices, data storage solutions, and communication platforms. Exclusions include systems managed solely by sanctioned third-party providers where contractual controls supersede internal policies. The policy applies globally to all business locations.",
+          "roles_and_responsibilities": [
+            {
+              "role": "Information Security Manager",
+              "responsibilities": [
+                "Develop, implement, and maintain access control standards",
+                "Monitor access control compliance",
+                "Approve privileged access requests"
+              ]
+            },
+            {
+              "role": "System Owner",
+              "responsibilities": [
+                "Assess access needs for systems under their control",
+                "Approve and review user access rights",
+                "Ensure timely revocation of access when no longer needed"
+              ]
+            },
+            {
+              "role": "Data Owner",
+              "responsibilities": [
+                "Classify data and assign appropriate access levels",
+                "Authorize data-specific access permissions"
+              ]
+            },
+            {
+              "role": "End User",
+              "responsibilities": [
+                "Use only authorized access rights",
+                "Safeguard authentication credentials",
+                "Report access-related incidents promptly"
+              ]
+            },
+            {
+              "role": "Compliance Officer",
+              "responsibilities": [
+                "Periodically review access logs and audit trails",
+                "Ensure alignment with regulatory requirements"
+              ]
+            }
+          ],
+          "policy_statements": [
+            {
+              "statement_id": "AC-01",
+              "title": "User Registration and De-registration",
+              "description": "All users must be formally registered, and their access must be approved in accordance with documented procedures.",
+              "requirements": [
+                "Access is granted on a need-to-know and least privilege basis.",
+                "De-registration and access revocation must occur immediately upon employment termination or role change."
+              ]
+            },
+            {
+              "statement_id": "AC-02",
+              "title": "Access Rights Review",
+              "description": "System owners must review user access rights at least quarterly.",
+              "requirements": [
+                "Reviews ensure that access remains appropriate for each user\u2019s current role and responsibilities.",
+                "Any inappropriate access must be remediated promptly."
+              ]
+            },
+            {
+              "statement_id": "AC-03",
+              "title": "Authentication Management",
+              "description": "Strong authentication mechanisms, such as multi-factor authentication, must be used where appropriate.",
+              "requirements": [
+                "All privileged and remote access must require multi-factor authentication.",
+                "Password complexity requirements must be enforced according to organizational standards."
+              ]
+            },
+            {
+              "statement_id": "AC-04",
+              "title": "Privileged Access Control",
+              "description": "Privileges must be granted judiciously, monitored, and reviewed regularly.",
+              "requirements": [
+                "Privileged accounts are to be used only for designated administrative functions.",
+                "Privileged user activities must be logged and reviewed for anomalies."
+              ]
+            },
+            {
+              "statement_id": "AC-05",
+              "title": "Third-Party Access",
+              "description": "Third-party access to systems and data is permitted only when necessary and must be controlled through formal agreements and monitoring.",
+              "requirements": [
+                "Third-party users are subject to the same access provisioning and review processes as internal users.",
+                "Access must be removed at project completion or contract termination."
+              ]
+            }
+          ],
+          "procedures": [
+            {
+              "procedure_id": "PROC-AC-01",
+              "title": "User Access Provisioning",
+              "steps": [
+                "Manager submits a formal access request for a new user.",
+                "System Owner reviews and approves access based on role requirements.",
+                "IT administers user account creation, assigns roles and permissions.",
+                "User is notified and provided with initial login instructions."
+              ]
+            },
+            {
+              "procedure_id": "PROC-AC-02",
+              "title": "User Access Revocation",
+              "steps": [
+                "HR notifies IT of employee separation or role change.",
+                "IT disables user accounts and removes system access.",
+                "System Owner verifies the revocation is complete.",
+                "Access rights logs are updated and retained for audit purposes."
+              ]
+            },
+            {
+              "procedure_id": "PROC-AC-03",
+              "title": "Quarterly Access Review",
+              "steps": [
+                "System Owner exports a list of users and access rights.",
+                "Review is performed to verify appropriateness of access.",
+                "Findings are documented, and any changes required are actioned.",
+                "Completed review is submitted to Information Security Manager for retention."
+              ]
+            }
+          ],
+          "compliance_requirements": {
+            "iso27001_controls": [
+              "A.5.15",
+              "A.5.16",
+              "A.5.17",
+              "A.5.18",
+              "A.8.2",
+              "A.8.3"
+            ],
+            "control_mappings": [
+              {
+                "control_id": "A.5.15",
+                "control_name": "Access control",
+                "policy_alignment": "All access to information and systems is managed and controlled in line with business and security requirements."
+              },
+              {
+                "control_id": "A.5.16",
+                "control_name": "Identity management",
+                "policy_alignment": "Identity lifecycle (provisioning, review, deactivation) is governed through structured processes."
+              },
+              {
+                "control_id": "A.5.17",
+                "control_name": "Authentication information",
+                "policy_alignment": "Requirements for authentication, including multi-factor authentication, are enforced."
+              },
+              {
+                "control_id": "A.5.18",
+                "control_name": "Access rights",
+                "policy_alignment": "Granting and reviewing of access rights is controlled and documented."
+              },
+              {
+                "control_id": "A.8.2",
+                "control_name": "Privileged access rights",
+                "policy_alignment": "Privileged access is tightly controlled, limited, and reviewed regularly."
+              },
+              {
+                "control_id": "A.8.3",
+                "control_name": "Information access restriction",
+                "policy_alignment": "Information access is restricted according to classification and need-to-know principles."
+              }
+            ]
+          },
+          "review_schedule": {
+            "frequency": "Annual",
+            "responsible_party": "Information Security Manager",
+            "approval_authority": "Chief Information Officer (CIO)"
+          }
+        }
+      },
+      "metadata": {
+        "company_name": "Sample Company Ltd.",
+        "industry_sector": "Technology",
+        "company_size": "Medium (51-500 employees)",
+        "generation_notes": "Sample Access Control Policy generated for demonstration. Roles, procedures, and frequency adapted for a technology firm of medium size. Minor assumptions made on system usage and organizational structure."
+      }
+    },
+    "metadata": {
+      "agent_name": "Policy Generator Agent",
+      "timestamp": "2024-07-03T15:00:00Z"
+    }
+  }
+}

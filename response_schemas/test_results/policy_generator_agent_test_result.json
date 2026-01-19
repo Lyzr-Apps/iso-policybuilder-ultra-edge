@@ -1,0 +1,246 @@
+{
+  "agent_name": "Policy Generator Agent",
+  "agent_id": "696da1a2c3a33af8ef060f83",
+  "test_message": "{\"policyTypes\": [\"Information Security Policy\"], \"companyName\": \"TechCorp Inc\", \"industrySector\": \"Technology\", \"companySize\": \"201-1000\", \"specificRequirements\": \"Focus on remote work security and cloud data protection\"}",
+  "expected_purpose": "policy_generator",
+  "timestamp": "2026-01-19T03:16:36.923261",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "policy_document": {
+        "title": "Information Security Policy",
+        "policy_type": "Information Security Policy",
+        "version": "1.0",
+        "effective_date": "2024-06-10",
+        "review_date": "2025-06-10",
+        "sections": {
+          "purpose": "The purpose of this Information Security Policy is to establish the strategic framework for protecting the confidentiality, integrity, and availability of TechCorp Inc\u2019s information assets. The policy emphasizes security controls relevant to a technology-driven organization with significant remote work and cloud-based operations, ensuring regulatory compliance, business continuity, and stakeholder confidence.",
+          "scope": "This policy applies to all employees, contractors, consultants, temporary workers, third-party service providers, and any other individuals or entities with access to TechCorp Inc's information systems, data, and networks. It covers all physical and digital information assets, on-premises infrastructure, cloud environments, remote work devices, and associated processes, regardless of geographical location. There are no exclusions; exceptions must be documented and approved by the Information Security Manager.",
+          "roles_and_responsibilities": [
+            {
+              "role": "Information Security Manager",
+              "responsibilities": [
+                "Develop, implement, and maintain information security policies.",
+                "Coordinate security initiatives for remote work and cloud protection.",
+                "Lead security awareness training.",
+                "Monitor regulatory and industry requirements."
+              ]
+            },
+            {
+              "role": "System Owners",
+              "responsibilities": [
+                "Ensure assigned systems comply with security standards.",
+                "Approve system-specific access and monitor usage.",
+                "Oversee secure deployment of cloud-based resources."
+              ]
+            },
+            {
+              "role": "Data Owners",
+              "responsibilities": [
+                "Classify and authorize access to data within their purview.",
+                "Regularly review and update data classification, especially for sensitive cloud-stored data."
+              ]
+            },
+            {
+              "role": "End Users",
+              "responsibilities": [
+                "Comply with company security practices for remote work and cloud services.",
+                "Report security incidents promptly.",
+                "Participate in mandatory security training."
+              ]
+            },
+            {
+              "role": "Compliance Officers",
+              "responsibilities": [
+                "Monitor adherence to security policies.",
+                "Ensure compliance with legal and regulatory requirements."
+              ]
+            },
+            {
+              "role": "IT Support",
+              "responsibilities": [
+                "Implement technical security controls (e.g., MFA, encryption) for remote and cloud access.",
+                "Support users in resolving security-related technical issues."
+              ]
+            }
+          ],
+          "policy_statements": [
+            {
+              "statement_id": "ISP-01",
+              "title": "Information Security Governance",
+              "description": "TechCorp Inc shall maintain an effective information security management system (ISMS) aligned with ISO27001:2022, with defined leadership and oversight responsibilities.",
+              "requirements": [
+                "Establish and maintain ISMS governance with leadership endorsement.",
+                "Regularly review and update information security policies."
+              ]
+            },
+            {
+              "statement_id": "ISP-02",
+              "title": "Remote Work Security",
+              "description": "Ensure robust security for remote work environments through standardized practices and controls.",
+              "requirements": [
+                "Mandatory use of VPN or secure access solutions for all remote connections.",
+                "Multi-factor authentication (MFA) required for remote and cloud service access.",
+                "Endpoint protection software must be installed and maintained on all remote devices."
+              ]
+            },
+            {
+              "statement_id": "ISP-03",
+              "title": "Cloud Data Protection",
+              "description": "Protect data stored, processed, or transmitted via cloud services through encryption, access controls, and vendor due diligence.",
+              "requirements": [
+                "All sensitive or critical information must be encrypted at rest and in transit.",
+                "Access to cloud data governed by least privilege and role-based access control.",
+                "Regular review of cloud service providers for compliance and security posture."
+              ]
+            },
+            {
+              "statement_id": "ISP-04",
+              "title": "Asset Management",
+              "description": "Maintain an inventory of information assets, including remote and cloud-based resources.",
+              "requirements": [
+                "All assets classified and tracked in an asset register.",
+                "Remote devices and cloud resources subject to the same controls as on-premises systems."
+              ]
+            },
+            {
+              "statement_id": "ISP-05",
+              "title": "Security Awareness and Training",
+              "description": "Provide ongoing security awareness training focused on remote work and cloud threats.",
+              "requirements": [
+                "Mandatory annual training for all employees.",
+                "Specialized sessions focused on phishing, remote access threats, and cloud security risks."
+              ]
+            },
+            {
+              "statement_id": "ISP-06",
+              "title": "Incident Management",
+              "description": "Establish protocols for timely detection, reporting, and management of security incidents, including those originating from remote or cloud environments.",
+              "requirements": [
+                "All incidents must be reported to the Information Security Manager within one hour of detection.",
+                "Remote workers and cloud administrators must follow documented incident response procedures."
+              ]
+            }
+          ],
+          "procedures": [
+            {
+              "procedure_id": "PR-ISP-01",
+              "title": "Remote Work Device Onboarding",
+              "steps": [
+                "Register device in the corporate asset inventory.",
+                "Install endpoint protection and encryption tools.",
+                "Configure device to require strong passwords and enable MFA.",
+                "Run compliance check before granting network or cloud access."
+              ]
+            },
+            {
+              "procedure_id": "PR-ISP-02",
+              "title": "Cloud Service Provider Security Assessment",
+              "steps": [
+                "Complete a risk assessment of the cloud service provider.",
+                "Review provider\u2019s compliance certificates and contracts.",
+                "Ensure contract includes security and data protection clauses.",
+                "Review provider security posture annually."
+              ]
+            },
+            {
+              "procedure_id": "PR-ISP-03",
+              "title": "Security Incident Reporting for Remote and Cloud Environments",
+              "steps": [
+                "Detect unusual activity or suspected incident.",
+                "Notify Information Security Manager immediately.",
+                "Document the incident using the prescribed form.",
+                "Participate in incident containment and follow-up actions."
+              ]
+            }
+          ],
+          "compliance_requirements": {
+            "iso27001_controls": [
+              "A.5.1",
+              "A.5.2",
+              "A.5.7",
+              "A.5.10",
+              "A.5.12",
+              "A.5.15",
+              "A.5.24",
+              "A.5.29",
+              "A.8.2",
+              "A.8.8"
+            ],
+            "control_mappings": [
+              {
+                "control_id": "A.5.1",
+                "control_name": "Policies for information security",
+                "policy_alignment": "Establishes and maintains the overall information security policy."
+              },
+              {
+                "control_id": "A.5.2",
+                "control_name": "Information security roles and responsibilities",
+                "policy_alignment": "Defines roles and responsibilities for information security, particularly for remote and cloud contexts."
+              },
+              {
+                "control_id": "A.5.7",
+                "control_name": "Threat intelligence",
+                "policy_alignment": "Addresses ongoing awareness of risks, including those relevant to remote work and cloud usage."
+              },
+              {
+                "control_id": "A.5.10",
+                "control_name": "Acceptable use of information and assets",
+                "policy_alignment": "Provides rules for acceptable use in remote and cloud environments."
+              },
+              {
+                "control_id": "A.5.12",
+                "control_name": "Classification of information",
+                "policy_alignment": "Ensures classification and protection of cloud-stored and remote-accessible information."
+              },
+              {
+                "control_id": "A.5.15",
+                "control_name": "Access control",
+                "policy_alignment": "Restricts access to both on-premises and cloud-based systems via RBAC and MFA."
+              },
+              {
+                "control_id": "A.5.24",
+                "control_name": "Information security incident management planning and preparation",
+                "policy_alignment": "Specifies incident preparedness and response for all tech environments."
+              },
+              {
+                "control_id": "A.5.29",
+                "control_name": "Information security during disruption",
+                "policy_alignment": "Supports continuity of information security during disruptions to normal operations, including remote work scenarios."
+              },
+              {
+                "control_id": "A.8.2",
+                "control_name": "Privileged access rights",
+                "policy_alignment": "Enforces least privilege for cloud administrators and remote systems."
+              },
+              {
+                "control_id": "A.8.8",
+                "control_name": "Management of technical vulnerabilities",
+                "policy_alignment": "Requires timely patching of remote devices and cloud platforms."
+              }
+            ]
+          },
+          "review_schedule": {
+            "frequency": "Annual",
+            "responsible_party": "Information Security Manager",
+            "approval_authority": "Chief Information Officer",
+            "version_control_approach": "All policy changes will be versioned and logged, with documented approval records retained for audit purposes."
+          }
+        }
+      },
+      "metadata": {
+        "company_name": "TechCorp Inc",
+        "industry_sector": "Technology",
+        "company_size": "201-1000",
+        "generation_notes": "Policy tailored to a mid-sized technology firm with noted emphasis on remote work and cloud data protection. Company context, sector-specific risks, and ISO27001:2022 controls were considered throughout policy structure and statements."
+      }
+    },
+    "metadata": {
+      "agent_name": "Policy Generator Agent",
+      "timestamp": "2024-06-10T16:07:23Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"policy_document\": {\n      \"title\": \"Information Security Policy\",\n      \"policy_type\": \"Information Security Policy\",\n      \"version\": \"1.0\",\n      \"effective_date\": \"2024-06-10\",\n      \"review_date\": \"2025-06-10\",\n      \"sections\": {\n        \"purpose\": \"The purpose of this Information Security Policy is to establish the strategic framework for protecting the confidentiality, integrity, and availability of TechCorp Inc\u2019s information assets. The policy emphasizes security controls relevant to a technology-driven organization with significant remote work and cloud-based operations, ensuring regulatory compliance, business continuity, and stakeholder confidence.\",\n        \"scope\": \"This policy applies to all employees, contractors, consultants, temporary workers, third-party service providers, and any other individuals or entities with access to TechCorp Inc's information systems, data, and networks. It covers all physical and digital information assets, on-premises infrastructure, cloud environments, remote work devices, and associated processes, regardless of geographical location. There are no exclusions; exceptions must be documented and approved by the Information Security Manager.\",\n        \"roles_and_responsibilities\": [\n          {\n            \"role\": \"Information Security Manager\",\n            \"responsibilities\": [\n              \"Develop, implement, and maintain information security policies.\",\n              \"Coordinate security initiatives for remote work and cloud protection.\",\n              \"Lead security awareness training.\",\n              \"Monitor regulatory and industry requirements.\"\n            ]\n          },\n          {\n            \"role\": \"System Owners\",\n            \"responsibilities\": [\n              \"Ensure assigned systems comply with security standards.\",\n              \"Approve system-specific access and monitor usage.\",\n              \"Oversee secure deployment of cloud-based resources.\"\n            ]\n          },\n          {\n            \"role\": \"Data Owners\",\n            \"responsibilities\": [\n              \"Classify and authorize access to data within their purview.\",\n              \"Regularly review and update data classification, especially for sensitive cloud-stored data.\"\n            ]\n          },\n          {\n            \"role\": \"End Users\",\n            \"responsibilities\": [\n              \"Comply with company security practices for remote work and cloud services.\",\n              \"Report security incidents promptly.\",\n              \"Participate in mandatory security training.\"\n            ]\n          },\n          {\n            \"role\": \"Compliance Officers\",\n            \"responsibilities\": [\n              \"Monitor adherence to security policies.\",\n              \"Ensure compliance with legal and regulatory requirements.\"\n            ]\n          },\n          {\n            \"role\": \"IT Support\",\n            \"responsibilities\": [\n              \"Implement technical security controls (e.g., MFA, encryption) for remote and cloud access.\",\n              \"Support users in resolving security-related technical issues.\"\n            ]\n          }\n        ],\n        \"policy_statements\": [\n          {\n            \"statement_id\": \"ISP-01\",\n            \"title\": \"Information Security Governance\",\n            \"description\": \"TechCorp Inc shall maintain an effective information security management system (ISMS) aligned with ISO27001:2022, with defined leadership and oversight responsibilities.\",\n            \"requirements\": [\n              \"Establish and maintain ISMS governance with leadership endorsement.\",\n              \"Regularly review and update information security policies.\"\n            ]\n          },\n          {\n            \"statement_id\": \"ISP-02\",\n            \"title\": \"Remote Work Security\",\n            \"description\": \"Ensure robust security for remote work environments through standardized practices and controls.\",\n            \"requirements\": [\n              \"Mandatory use of VPN or secure access solutions for all remote connections.\",\n              \"Multi-factor authentication (MFA) required for remote and cloud service access.\",\n              \"Endpoint protection software must be installed and maintained on all remote devices.\"\n            ]\n          },\n          {\n            \"statement_id\": \"ISP-03\",\n            \"title\": \"Cloud Data Protection\",\n            \"description\": \"Protect data stored, processed, or transmitted via cloud services through encryption, access controls, and vendor due diligence.\",\n            \"requirements\": [\n              \"All sensitive or critical information must be encrypted at rest and in transit.\",\n              \"Access to cloud data governed by least privilege and role-based access control.\",\n              \"Regular review of cloud service providers for compliance and security posture.\"\n            ]\n          },\n          {\n            \"statement_id\": \"ISP-04\",\n            \"title\": \"Asset Management\",\n            \"description\": \"Maintain an inventory of information assets, including remote and cloud-based resources.\",\n            \"requirements\": [\n              \"All assets classified and tracked in an asset register.\",\n              \"Remote devices and cloud resources subject to the same controls as on-premises systems.\"\n            ]\n          },\n          {\n            \"statement_id\": \"ISP-05\",\n            \"title\": \"Security Awareness and Training\",\n            \"description\": \"Provide ongoing security awareness training focused on remote work and cloud threats.\",\n            \"requirements\": [\n              \"Mandatory annual training for all employees.\",\n              \"Specialized sessions focused on phishing, remote access threats, and cloud security risks.\"\n            ]\n          },\n          {\n            \"statement_id\": \"ISP-06\",\n            \"title\": \"Incident Management\",\n            \"description\": \"Establish protocols for timely detection, reporting, and management of security incidents, including those originating from remote or cloud environments.\",\n            \"requirements\": [\n              \"All incidents must be reported to the Information Security Manager within one hour of detection.\",\n              \"Remote workers and cloud administrators must follow documented incident response procedures.\"\n            ]\n          }\n        ],\n        \"procedures\": [\n          {\n            \"procedure_id\": \"PR-ISP-01\",\n            \"title\": \"Remote Work Device Onboarding\",\n            \"steps\": [\n              \"Register device in the corporate asset inventory.\",\n              \"Install endpoint protection and encryption tools.\",\n              \"Configure device to require strong passwords and enable MFA.\",\n              \"Run compliance check before granting network or cloud access.\"\n            ]\n          },\n          {\n            \"procedure_id\": \"PR-ISP-02\",\n            \"title\": \"Cloud Service Provider Security Assessment\",\n            \"steps\": [\n              \"Complete a risk assessment of the cloud service provider.\",\n              \"Review provider\u2019s compliance certificates and contracts.\",\n              \"Ensure contract includes security and data protection clauses.\",\n              \"Review provider security posture annually.\"\n            ]\n          },\n          {\n            \"procedure_id\": \"PR-ISP-03\",\n            \"title\": \"Security Incident Reporting for Remote and Cloud Environments\",\n            \"steps\": [\n              \"Detect unusual activity or suspected incident.\",\n              \"Notify Information Security Manager immediately.\",\n              \"Document the incident using the prescribed form.\",\n              \"Participate in incident containment and follow-up actions.\"\n            ]\n          }\n        ],\n        \"compliance_requirements\": {\n          \"iso27001_controls\": [\n            \"A.5.1\",\n            \"A.5.2\",\n            \"A.5.7\",\n            \"A.5.10\",\n            \"A.5.12\",\n            \"A.5.15\",\n            \"A.5.24\",\n            \"A.5.29\",\n            \"A.8.2\",\n            \"A.8.8\"\n          ],\n          \"control_mappings\": [\n            {\n              \"control_id\": \"A.5.1\",\n              \"control_name\": \"Policies for information security\",\n              \"policy_alignment\": \"Establishes and maintains the overall information security policy.\"\n            },\n            {\n              \"control_id\": \"A.5.2\",\n              \"control_name\": \"Information security roles and responsibilities\",\n              \"policy_alignment\": \"Defines roles and responsibilities for information security, particularly for remote and cloud contexts.\"\n            },\n            {\n              \"control_id\": \"A.5.7\",\n              \"control_name\": \"Threat intelligence\",\n              \"policy_alignment\": \"Addresses ongoing awareness of risks, including those relevant to remote work and cloud usage.\"\n            },\n            {\n              \"control_id\": \"A.5.10\",\n              \"control_name\": \"Acceptable use of information and assets\",\n              \"policy_alignment\": \"Provides rules for acceptable use in remote and cloud environments.\"\n            },\n            {\n              \"control_id\": \"A.5.12\",\n              \"control_name\": \"Classification of information\",\n              \"policy_alignment\": \"Ensures classification and protection of cloud-stored and remote-accessible information.\"\n            },\n            {\n              \"control_id\": \"A.5.15\",\n              \"control_name\": \"Access control\",\n              \"policy_alignment\": \"Restricts access to both on-premises and cloud-based systems via RBAC and MFA.\"\n            },\n            {\n              \"control_id\": \"A.5.24\",\n              \"control_name\": \"Information security incident management planning and preparation\",\n              \"policy_alignment\": \"Specifies incident preparedness and response for all tech environments.\"\n            },\n            {\n              \"control_id\": \"A.5.29\",\n              \"control_name\": \"Information security during disruption\",\n              \"policy_alignment\": \"Supports continuity of information security during disruptions to normal operations, including remote work scenarios.\"\n            },\n            {\n              \"control_id\": \"A.8.2\",\n              \"control_name\": \"Privileged access rights\",\n              \"policy_alignment\": \"Enforces least privilege for cloud administrators and remote systems.\"\n            },\n            {\n              \"control_id\": \"A.8.8\",\n              \"control_name\": \"Management of technical vulnerabilities\",\n              \"policy_alignment\": \"Requires timely patching of remote devices and cloud platforms.\"\n            }\n          ]\n        },\n        \"review_schedule\": {\n          \"frequency\": \"Annual\",\n          \"responsible_party\": \"Information Security Manager\",\n          \"approval_authority\": \"Chief Information Officer\",\n          \"version_control_approach\": \"All policy changes will be versioned and logged, with documented approval records retained for audit purposes.\"\n        }\n      }\n    },\n    \"metadata\": {\n      \"company_name\": \"TechCorp Inc\",\n      \"industry_sector\": \"Technology\",\n      \"company_size\": \"201-1000\",\n      \"generation_notes\": \"Policy tailored to a mid-sized technology firm with noted emphasis on remote work and cloud data protection. Company context, sector-specific risks, and ISO27001:2022 controls were considered throughout policy structure and statements.\"\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Policy Generator Agent\",\n    \"timestamp\": \"2024-06-10T16:07:23Z\"\n  }\n}"
+}
